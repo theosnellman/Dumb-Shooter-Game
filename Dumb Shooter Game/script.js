@@ -525,12 +525,6 @@ for (const enemy of enemies) {
     }
 }
 
-
-
-if (damageCooldown > 0) {
-    damageCooldown -= deltaTime;
-}
-
 for (const enemy of enemies) {
     if (enemy.damageCooldown > 0) {
         enemy.damageCooldown -= deltaTime;
